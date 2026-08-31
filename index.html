@@ -1,0 +1,15 @@
+graph TD
+    A[เริ่มต้น: ผู้ป่วยต้องการใช้เปล/อุปกรณ์] --> B[ฝั่งพยาบาล: กรอกข้อมูลผ่าน Web App]
+    B --> C[ระบบบันทึกข้อมูลเข้า Google Sheets]
+    C --> D[เสียงแจ้งเตือน Siren & อัปเดต Dashboard]
+    D --> E[ฝั่งพนักงานเปล: ตรวจสอบคิวบนหน้าจอ]
+    E --> F[พนักงานเปลไปรับผู้ป่วย & กดรับเคสในระบบ]
+    F --> G[สิ้นสุด: เคลื่อนย้ายผู้ป่วยถึงปลายทางปลอดภัย]
+    
+    style A fill:#f3f4f6,stroke:#333,stroke-width:2px
+    style B fill:#e0f2fe,stroke:#0284c7,stroke-width:2px
+    style C fill:#fef9c3,stroke:#ca8a04,stroke-width:2px
+    style D fill:#fee2e2,stroke:#dc2626,stroke-width:2px
+    style E fill:#e0f2fe,stroke:#0284c7,stroke-width:2px
+    style F fill:#dcfce7,stroke:#16a34a,stroke-width:2px
+    style G fill:#f3f4f6,stroke:#333,stroke-width:2px
